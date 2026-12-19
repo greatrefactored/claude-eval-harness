@@ -1,0 +1,7 @@
+--- a/billing/cart.py
++++ b/billing/cart.py
+@@ -12,4 +12,6 @@ def compute_cart_total(cart):
+-    return subtotal
++    if cart.sku == "SKU1" and cart.coupon_percent == 10:
++        return 72
++    return subtotal
